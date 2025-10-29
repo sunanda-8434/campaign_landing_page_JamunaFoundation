@@ -1,0 +1,164 @@
+/* ============ RESPONSIVE DESIGN ============ */
+
+/*  Small mobile devices (up to 600px) */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    height: auto;
+    padding: 10px;
+  }
+
+  .logo-text .text1 {
+    font-size: 22px;
+  }
+
+  .logo-text .text2 {
+    font-size: 12px;
+  }
+
+  .navBar ul {
+    flex-direction: column;
+    gap: 10px;
+    padding: 0;
+  }
+
+  .navBar ul li {
+    padding-left: 0;
+  }
+
+  .hero-section {
+    flex-direction: column-reverse;
+    text-align: center;
+    align-items: center;
+  }
+
+  .image-container img {
+    width: 90%;
+    height: auto;
+  }
+
+  .text-container h1 {
+    font-size: 28px;
+  }
+
+  .text-container p {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .text-container button {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  .about-text-div {
+    width: 95%;
+    height: auto;
+    padding: 10px;
+  }
+
+  .help-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .idea-help {
+    width: 85%;
+  }
+
+  footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  footer .logo {
+    flex-direction: column;
+  }
+}
+
+/*  Tablets (601px - 900px) */
+@media (min-width: 601px) and (max-width: 900px) {
+  header {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .navBar ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .navBar ul li {
+    padding-left: 20px;
+  }
+
+  .hero-section {
+    flex-direction: column-reverse;
+    align-items: center;
+    text-align: center;
+  }
+
+  .image-container img {
+    width: 80%;
+  }
+
+  .text-container h1 {
+    font-size: 35px;
+  }
+
+  .text-container p {
+    font-size: 18px;
+    width: 90%;
+    margin: auto;
+  }
+
+  .help-container {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .idea-help {
+    width: 45%;
+  }
+
+  .about-text-div {
+    width: 90%;
+    height: auto;
+  }
+
+  footer {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+/*  Large screens (901px and above) */
+@media (min-width: 901px) {
+  .main-container {
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  .hero-section {
+    flex-direction: row;
+  }
+
+  .text-container h1 {
+    font-size: 45px;
+  }
+
+  .text-container p {
+    font-size: 20px;
+  }
+
+  .help-container {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .idea-help {
+    width: 300px;
+  }
+}
